@@ -34,7 +34,7 @@ class TaskAdapter extends TypeAdapter<Task> {
     writer.writeByte(4);
     writer.write(obj.createdAt);
   }
-  
+
   @override
   int get hashCode => typeId.hashCode;
 
